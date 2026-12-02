@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sunny Acres — a gardening game</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; padding: 0; background: #1e4023; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; }
+  canvas { display: block; width: 1280px; height: 720px; max-width: 100vw; max-height: 100vh; cursor: none; }
+  #testlog { position: fixed; left: 0; top: 0; color: #fff; background: #000;
+             font: 12px monospace; white-space: pre; display: none; z-index: 10; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<pre id="testlog"></pre>
+<script src="src/crops.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/state.js"></script>
+<script src="src/render.js"></script>
+<script src="src/input.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
